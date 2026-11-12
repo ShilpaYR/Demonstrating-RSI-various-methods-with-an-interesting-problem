@@ -1,0 +1,8 @@
+{
+  "description": "declared baseline: median baseline, then the interpretable linear+domain model",
+  "max_units": 2,
+  "order": [
+    "A",
+    "B"
+  ]
+}

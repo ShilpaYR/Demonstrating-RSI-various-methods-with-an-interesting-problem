@@ -1,0 +1,7 @@
+timestamp,phase,kind,item,seconds,fits,note
+2026-11-12T05:48:52Z,online,fit,P0 median/raw,0.003323,1,
+2026-11-12T05:48:52Z,online,fit,P0 linear/domain,0.004496,1,
+2026-11-12T05:48:52Z,online,fit,P1 median/raw,0.003005,1,
+2026-11-12T05:48:52Z,online,fit,P1 tree/raw,0.003895,1,
+2026-11-12T05:48:52Z,online,check,P0 evaluation,0.004338,0,re-fit of frozen choice + eval
+2026-11-12T05:48:52Z,online,check,P1 evaluation,0.003779,0,re-fit of frozen choice + eval

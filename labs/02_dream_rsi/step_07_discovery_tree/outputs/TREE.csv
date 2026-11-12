@@ -1,0 +1,6 @@
+node,parent,recipe,status,selection_mae,fit_seconds,proposal_seconds,trial_record,recipe_json
+R,,workspace,root,,0.0,0.0,,
+A,R,median/raw,ok,15.790652,0.011279,0.0,trials/A.json,"{""features"": ""raw"", ""model"": ""median"", ""seed"": 17}"
+B,A,linear/domain,ok,5.637845,0.004899,1e-05,trials/B.json,"{""features"": ""domain"", ""model"": ""linear"", ""seed"": 17}"
+C,A,tree/raw,ok,5.513138,0.004165,1e-05,trials/C.json,"{""features"": ""raw"", ""model"": ""tree"", ""seed"": 17}"
+D,C,forest/domain (proposed),proposed,,0.0,1e-06,,"{""features"": ""domain"", ""model"": ""forest"", ""seed"": 17}"

@@ -1,0 +1,19 @@
+{
+  "shared_fraction_row_split": 0.7233009708737864,
+  "grouped": {
+    "split": "by mix design (follow-up)",
+    "gbm_domain": 3.843896,
+    "linear_domain": 5.96983,
+    "advantage": 0.35611298814204084,
+    "selection_rows_sharing_train_mix": 0.0
+  },
+  "row": {
+    "split": "row-level (10.19)",
+    "gbm_domain": 3.533775,
+    "linear_domain": 6.027343,
+    "advantage": 0.4137093243241674,
+    "selection_rows_sharing_train_mix": 0.7233009708737864
+  },
+  "holds": true,
+  "optimism": 0.08775912444906653
+}

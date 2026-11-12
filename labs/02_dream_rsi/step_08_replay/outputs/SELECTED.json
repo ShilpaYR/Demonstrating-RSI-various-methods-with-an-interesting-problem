@@ -1,0 +1,14 @@
+{
+  "baseline_policy": "P0",
+  "baseline_policy_hash": "efbeced782d84ed6",
+  "frozen_at": "2026-11-12T05:48:52Z",
+  "is_update": true,
+  "replay_scores": {
+    "P0": 5.637845,
+    "P1": 5.513138
+  },
+  "selected_policy": "P1",
+  "selected_policy_hash": "ad643c15ece2dee8",
+  "selection_rule": "lowest best recorded MAE; tie -> fewer units",
+  "tree_hash": "78d5c85754bf2804"
+}

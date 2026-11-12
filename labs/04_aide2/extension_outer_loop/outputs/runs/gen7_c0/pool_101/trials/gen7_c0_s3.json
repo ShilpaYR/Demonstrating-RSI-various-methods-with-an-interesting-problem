@@ -1,0 +1,44 @@
+{
+  "trial_id": "gen7_c0_s3",
+  "recipe": {
+    "model": "tree",
+    "features": "raw",
+    "seed": 17
+  },
+  "recipe_id": "tree/raw",
+  "recipe_hash": "5d99f01589c7",
+  "task": "pool_seed101",
+  "split_fingerprint": "cb0e367db5963231",
+  "status": "ok",
+  "n_train": 494,
+  "n_selection": 165,
+  "selection_mae": 6.761365,
+  "fit_seconds": 0.004263,
+  "predictions": "trials/gen7_c0_s3_predictions.csv",
+  "slices": {
+    "age<=7d": {
+      "n": 34,
+      "mae": 5.693607843137255
+    },
+    "age_8-28d": {
+      "n": 83,
+      "mae": 7.9337650602409635
+    },
+    "age>28d": {
+      "n": 48,
+      "mae": 5.490416666666666
+    },
+    "contains_flyash": {
+      "n": 83,
+      "mae": 7.262684738955823
+    },
+    "no_flyash": {
+      "n": 82,
+      "mae": 6.253930894308943
+    },
+    "high_strength>50MPa": {
+      "n": 37,
+      "mae": 9.842198198198199
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "parent_links_resolve": true,
+  "trials": [
+    {
+      "node": "A",
+      "trial_id_matches": true,
+      "mae_recomputed_from_predictions": true
+    },
+    {
+      "node": "B",
+      "trial_id_matches": true,
+      "mae_recomputed_from_predictions": true
+    },
+    {
+      "node": "C",
+      "trial_id_matches": true,
+      "mae_recomputed_from_predictions": true
+    }
+  ],
+  "fits_used": 3,
+  "fit_budget": 3,
+  "tree_frozen_hash": "78d5c85754bf2804"
+}

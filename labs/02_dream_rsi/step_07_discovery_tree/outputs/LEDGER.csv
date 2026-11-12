@@ -1,0 +1,6 @@
+timestamp,phase,kind,item,seconds,fits,note
+2026-11-12T05:48:52Z,discovery,fit,A median/raw,0.011279,1,
+2026-11-12T05:48:52Z,discovery,proposal,"actor proposes B,C",1.9e-05,0,rule-based actor; LLM cost: none
+2026-11-12T05:48:52Z,discovery,fit,B linear/domain,0.004899,1,
+2026-11-12T05:48:52Z,discovery,fit,C tree/raw,0.004165,1,
+2026-11-12T05:48:52Z,discovery,proposal,actor proposes D (not fitted),1e-06,0,budget exhausted

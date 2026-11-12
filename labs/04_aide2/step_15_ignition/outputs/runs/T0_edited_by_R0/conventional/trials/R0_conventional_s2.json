@@ -1,0 +1,44 @@
+{
+  "trial_id": "R0_conventional_s2",
+  "recipe": {
+    "model": "linear",
+    "features": "raw",
+    "seed": 17
+  },
+  "recipe_id": "linear/raw",
+  "recipe_hash": "282b06fc756d",
+  "task": "conventional",
+  "split_fingerprint": "0abbfd6e26ed625e",
+  "status": "ok",
+  "n_train": 276,
+  "n_selection": 92,
+  "selection_mae": 9.599648,
+  "fit_seconds": 0.004765,
+  "predictions": "trials/R0_conventional_s2_predictions.csv",
+  "slices": {
+    "age<=7d": {
+      "n": 24,
+      "mae": 9.83400172126043
+    },
+    "age_8-28d": {
+      "n": 38,
+      "mae": 8.473131625994457
+    },
+    "age>28d": {
+      "n": 30,
+      "mae": 10.83908458812153
+    },
+    "contains_flyash": {
+      "n": 0,
+      "mae": null
+    },
+    "no_flyash": {
+      "n": 92,
+      "mae": 9.599647616757453
+    },
+    "high_strength>50MPa": {
+      "n": 30,
+      "mae": 12.539362147209545
+    }
+  }
+}

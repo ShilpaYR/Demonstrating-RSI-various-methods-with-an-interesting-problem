@@ -1,0 +1,44 @@
+{
+  "trial_id": "gen4_c2_s4",
+  "recipe": {
+    "model": "forest",
+    "features": "abrams_only",
+    "seed": 17
+  },
+  "recipe_id": "forest/abrams_only",
+  "recipe_hash": "4db8c45e8270",
+  "task": "pool_seed103",
+  "split_fingerprint": "db2f55414f24d323",
+  "status": "ok",
+  "n_train": 494,
+  "n_selection": 165,
+  "selection_mae": 3.85541,
+  "fit_seconds": 0.400125,
+  "predictions": "trials/gen4_c2_s4_predictions.csv",
+  "slices": {
+    "age<=7d": {
+      "n": 36,
+      "mae": 4.206697993827179
+    },
+    "age_8-28d": {
+      "n": 75,
+      "mae": 4.341961260846563
+    },
+    "age>28d": {
+      "n": 54,
+      "mae": 2.945450946502056
+    },
+    "contains_flyash": {
+      "n": 87,
+      "mae": 4.224548000364895
+    },
+    "no_flyash": {
+      "n": 78,
+      "mae": 3.4436781720594323
+    },
+    "high_strength>50MPa": {
+      "n": 34,
+      "mae": 4.548190155228774
+    }
+  }
+}

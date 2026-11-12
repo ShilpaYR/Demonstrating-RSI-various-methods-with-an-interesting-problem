@@ -1,0 +1,16 @@
+[
+  {
+    "node": "R",
+    "parent": "",
+    "recipe": "initial workspace (no model)",
+    "selection_mae": "",
+    "status": "root"
+  },
+  {
+    "node": "A",
+    "parent": "R",
+    "recipe": "median/raw",
+    "selection_mae": "",
+    "status": "planned"
+  }
+]

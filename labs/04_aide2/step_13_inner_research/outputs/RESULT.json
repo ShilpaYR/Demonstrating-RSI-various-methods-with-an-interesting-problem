@@ -1,0 +1,18 @@
+{
+  "program": [
+    "D:median",
+    "D:linear",
+    "D:tree",
+    "I:domain"
+  ],
+  "procedure_hash": "62c26861f25b",
+  "retained": "tree/domain",
+  "retained_recipe": {
+    "model": "tree",
+    "features": "domain",
+    "seed": 17
+  },
+  "retained_mae": 5.226863,
+  "fits": 4,
+  "duplicates": 0
+}

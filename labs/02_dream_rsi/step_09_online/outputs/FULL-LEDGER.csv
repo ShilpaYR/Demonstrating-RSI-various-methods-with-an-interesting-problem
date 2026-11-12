@@ -1,0 +1,17 @@
+timestamp,phase,kind,item,seconds,fits,note,lab
+2026-11-12T05:48:52Z,discovery,fit,A median/raw,0.011279,1,,10.07
+2026-11-12T05:48:52Z,discovery,proposal,"actor proposes B,C",1.9e-05,0,rule-based actor; LLM cost: none,10.07
+2026-11-12T05:48:52Z,discovery,fit,B linear/domain,0.004899,1,,10.07
+2026-11-12T05:48:52Z,discovery,fit,C tree/raw,0.004165,1,,10.07
+2026-11-12T05:48:52Z,discovery,proposal,actor proposes D (not fitted),1e-06,0,budget exhausted,10.07
+2026-11-12T05:48:52Z,replay:primary,replay,P0,0.000315,0,reused 2 recorded outcomes,10.08
+2026-11-12T05:48:52Z,replay:primary,replay,P1,0.000175,0,reused 2 recorded outcomes,10.08
+2026-11-12T05:48:52Z,replay:unsupported,replay,UNSUPPORTED_A_C_D,0.000206,0,reused 2 recorded outcomes,10.08
+2026-11-12T05:48:52Z,replay:reduced-coverage,replay,P0_without_C,0.000247,0,reused 2 recorded outcomes,10.08
+2026-11-12T05:48:52Z,replay:reduced-coverage,replay,P1_without_C,0.000131,0,reused 1 recorded outcomes,10.08
+2026-11-12T05:48:52Z,online,fit,P0 median/raw,0.003323,1,,10.09
+2026-11-12T05:48:52Z,online,fit,P0 linear/domain,0.004496,1,,10.09
+2026-11-12T05:48:52Z,online,fit,P1 median/raw,0.003005,1,,10.09
+2026-11-12T05:48:52Z,online,fit,P1 tree/raw,0.003895,1,,10.09
+2026-11-12T05:48:52Z,online,check,P0 evaluation,0.004338,0,re-fit of frozen choice + eval,10.09
+2026-11-12T05:48:52Z,online,check,P1 evaluation,0.003779,0,re-fit of frozen choice + eval,10.09

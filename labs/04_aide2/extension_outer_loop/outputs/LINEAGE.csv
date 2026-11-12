@@ -1,0 +1,4 @@
+generation,program,hash,dev_mean_mae,change
+0,D:median D:linear D:tree I:domain,62c26861f25b,5.091991666666666,start (R0 from lab 10.13)
+1,D:median D:linear D:forest I:domain,76cc7c147d36,4.047805333333334,"replace low-gain D:tree (step 3, mean gain 2.30 MPa) with D:forest"
+2,D:median D:linear D:forest D:gbm,512bb4dde684,3.8650446666666665,"replace low-gain I:domain (step 4, mean gain 0.17 MPa) with D:gbm"

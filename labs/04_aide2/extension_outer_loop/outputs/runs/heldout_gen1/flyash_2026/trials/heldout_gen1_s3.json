@@ -1,0 +1,44 @@
+{
+  "trial_id": "heldout_gen1_s3",
+  "recipe": {
+    "model": "forest",
+    "features": "raw",
+    "seed": 17
+  },
+  "recipe_id": "forest/raw",
+  "recipe_hash": "92a082476168",
+  "task": "flyash",
+  "split_fingerprint": "211aa71fb48cb6d3",
+  "status": "ok",
+  "n_train": 218,
+  "n_selection": 73,
+  "selection_mae": 3.877468,
+  "fit_seconds": 0.247297,
+  "predictions": "trials/heldout_gen1_s3_predictions.csv",
+  "slices": {
+    "age<=7d": {
+      "n": 10,
+      "mae": 3.9507355555555757
+    },
+    "age_8-28d": {
+      "n": 41,
+      "mae": 4.065048780487777
+    },
+    "age>28d": {
+      "n": 22,
+      "mae": 3.4945818181818185
+    },
+    "contains_flyash": {
+      "n": 73,
+      "mae": 3.877467884322665
+    },
+    "no_flyash": {
+      "n": 0,
+      "mae": null
+    },
+    "high_strength>50MPa": {
+      "n": 15,
+      "mae": 6.337662222222182
+    }
+  }
+}

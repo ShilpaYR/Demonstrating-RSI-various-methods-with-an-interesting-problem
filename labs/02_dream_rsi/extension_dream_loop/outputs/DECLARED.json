@@ -1,0 +1,17 @@
+{
+  "BETA": 0.1,
+  "K_MAX": 12,
+  "pi0": {
+    "k": 2,
+    "patience": null,
+    "root_drafts": 4,
+    "select": "breadth_first"
+  },
+  "policy_space_size": 54,
+  "score": "mean regret (MPa) + BETA * mean fits; lower is better",
+  "tasks": [
+    "conventional",
+    "flyash",
+    "main_grouped"
+  ]
+}

@@ -1,0 +1,7 @@
+target,fixture,retained_mae,pass
+T0 edited by R0,F1 domain features help a non-linear model,6.0,False
+T0 edited by R0,F2 domain features hurt (noisy engineered columns),6.0,False
+T0 edited by R0,F3 everything simple is enough (linear world),3.0,True
+T0 edited by R1,F1 domain features help a non-linear model,4.5,False
+T0 edited by R1,F2 domain features hurt (noisy engineered columns),6.0,False
+T0 edited by R1,F3 everything simple is enough (linear world),3.0,True

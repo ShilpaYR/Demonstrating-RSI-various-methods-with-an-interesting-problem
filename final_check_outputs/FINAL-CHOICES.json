@@ -1,0 +1,25 @@
+{
+  "choices": {
+    "AIDE\u00b2 R0 retained (10.13)": {
+      "features": "domain",
+      "model": "tree",
+      "seed": 17
+    },
+    "AIDE\u00b2 R1 retained (10.14)": {
+      "features": "domain",
+      "model": "tree",
+      "seed": 17
+    },
+    "ScientistTwo confirmed (10.19)": {
+      "features": "domain",
+      "model": "gbm",
+      "seed": 17
+    },
+    "reference: ScientistTwo baseline (10.18)": {
+      "features": "raw",
+      "model": "linear",
+      "seed": 17
+    }
+  },
+  "frozen_at": "2026-11-12T05:49:45Z"
+}

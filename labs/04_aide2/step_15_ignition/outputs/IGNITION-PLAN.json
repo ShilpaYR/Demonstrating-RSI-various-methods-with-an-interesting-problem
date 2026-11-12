@@ -1,0 +1,41 @@
+{
+  "allowed_edits": "reorder/replace tokens via the declared projection; program length (= fit budget) stays 4; evaluator, data and operators cannot be changed",
+  "decision_rule": "call R1 the better improver only if it wins on BOTH outcomes; otherwise inconclusive",
+  "edited_targets": {
+    "T0 edited by R0": [
+      "D:median",
+      "D:linear",
+      "D:tree",
+      "D:poly_linear"
+    ],
+    "T0 edited by R1": [
+      "D:median",
+      "D:tree",
+      "I:domain",
+      "D:linear"
+    ]
+  },
+  "frozen_at": "2026-11-12T05:49:00Z",
+  "improvers": {
+    "R0": [
+      "D:median",
+      "D:linear",
+      "D:tree"
+    ],
+    "R1": [
+      "D:median",
+      "D:tree",
+      "I:domain"
+    ]
+  },
+  "not_reused": "the 10.14 task-search MAE is NOT used as evidence here",
+  "outcome_a": "pass/fail on 3 constructed fixtures (retained MAE within 5% of the fixture's best recipe), no fits",
+  "outcome_b": "retained selection MAE of each edited target on 3 held-out tasks; separately declared budget = 2 targets x 3 tasks x 4 fits = 24 fits",
+  "question": "Does the researcher that won task search (R1) also produce the better researcher when it acts as the improver?",
+  "starting_researcher_T0": [
+    "D:median",
+    "D:linear",
+    "D:poly_linear",
+    "D:forest"
+  ]
+}

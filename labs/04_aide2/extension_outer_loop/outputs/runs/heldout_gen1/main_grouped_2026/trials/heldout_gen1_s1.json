@@ -1,0 +1,44 @@
+{
+  "trial_id": "heldout_gen1_s1",
+  "recipe": {
+    "model": "median",
+    "features": "raw",
+    "seed": 17
+  },
+  "recipe_id": "median/raw",
+  "recipe_hash": "673971373969",
+  "task": "main_grouped",
+  "split_fingerprint": "0d55c6bdd99228e8",
+  "status": "ok",
+  "n_train": 500,
+  "n_selection": 163,
+  "selection_mae": 12.938528,
+  "fit_seconds": 0.003073,
+  "predictions": "trials/heldout_gen1_s1_predictions.csv",
+  "slices": {
+    "age<=7d": {
+      "n": 38,
+      "mae": 17.52605263157895
+    },
+    "age_8-28d": {
+      "n": 79,
+      "mae": 11.609493670886076
+    },
+    "age>28d": {
+      "n": 46,
+      "mae": 11.431304347826087
+    },
+    "contains_flyash": {
+      "n": 60,
+      "mae": 12.9445
+    },
+    "no_flyash": {
+      "n": 103,
+      "mae": 12.93504854368932
+    },
+    "high_strength>50MPa": {
+      "n": 34,
+      "mae": 21.97647058823529
+    }
+  }
+}

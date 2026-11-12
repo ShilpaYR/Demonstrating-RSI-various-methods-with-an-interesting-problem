@@ -1,0 +1,30 @@
+{
+  "ablation": {
+    "features": "domain",
+    "model": "linear",
+    "seed": 17
+  },
+  "confirm": {
+    "conditions": "full training partition, same selection partition and seed",
+    "runs": "selected idea + its ablation (component removed, domain features kept)"
+  },
+  "frozen_at": "2026-11-12T05:49:44Z",
+  "ideas": {
+    "I1 boosted trees": {
+      "features": "domain",
+      "model": "gbm",
+      "seed": 17
+    },
+    "I2 pairwise interactions": {
+      "features": "domain",
+      "model": "poly_linear",
+      "seed": 17
+    }
+  },
+  "screen": {
+    "advance_rule": "lower screening MAE advances",
+    "cost_limit": "2 fits",
+    "metric": "selection MAE",
+    "subset": "random 30% of the training partition (seed 17), development only"
+  }
+}

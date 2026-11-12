@@ -1,0 +1,8 @@
+{
+  "description": "challenger: median baseline, then a non-linear tree on raw inputs",
+  "max_units": 2,
+  "order": [
+    "A",
+    "C"
+  ]
+}

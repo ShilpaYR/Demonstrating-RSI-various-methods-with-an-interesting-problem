@@ -1,0 +1,44 @@
+{
+  "trial_id": "heldout_R_human_s3",
+  "recipe": {
+    "model": "forest",
+    "features": "domain",
+    "seed": 17
+  },
+  "recipe_id": "forest/domain",
+  "recipe_hash": "eda7dd62170d",
+  "task": "conventional",
+  "split_fingerprint": "0abbfd6e26ed625e",
+  "status": "ok",
+  "n_train": 276,
+  "n_selection": 92,
+  "selection_mae": 3.569007,
+  "fit_seconds": 0.380745,
+  "predictions": "trials/heldout_R_human_s3_predictions.csv",
+  "slices": {
+    "age<=7d": {
+      "n": 24,
+      "mae": 2.4563430555555716
+    },
+    "age_8-28d": {
+      "n": 38,
+      "mae": 5.091478947368401
+    },
+    "age>28d": {
+      "n": 30,
+      "mae": 2.5306744444444487
+    },
+    "contains_flyash": {
+      "n": 0,
+      "mae": null
+    },
+    "no_flyash": {
+      "n": 92,
+      "mae": 3.5690072463768088
+    },
+    "high_strength>50MPa": {
+      "n": 30,
+      "mae": 4.130218888888899
+    }
+  }
+}

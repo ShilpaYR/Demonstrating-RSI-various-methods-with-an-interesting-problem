@@ -1,0 +1,5 @@
+researcher,program,heldout_mean_mae,conventional:2026,flyash:2026,main_grouped:2026
+R0,D:median D:linear D:tree I:domain,4.961853333333333,4.917774,4.530521,5.437265
+R_human,D:linear D:forest I:domain D:gbm,3.6997319999999996,3.569007,3.379995,4.150194
+gen1,D:median D:linear D:forest I:domain,3.7867710000000003,3.569007,3.641112,4.150194
+gen2,D:median D:linear D:forest D:gbm,4.0048683333333335,4.056404,3.379995,4.578206

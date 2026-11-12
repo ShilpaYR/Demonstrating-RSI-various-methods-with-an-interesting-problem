@@ -1,0 +1,6 @@
+{
+  "k": 1,
+  "patience": 2,
+  "root_drafts": 2,
+  "select": "breadth_first"
+}

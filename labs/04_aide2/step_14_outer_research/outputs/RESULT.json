@@ -1,0 +1,29 @@
+{
+  "rows": [
+    {
+      "researcher": "R0",
+      "program": "D:median D:linear D:tree",
+      "fits": 3,
+      "retained": "tree/raw",
+      "retained_selection_mae": 6.087008,
+      "rejected_or_wasted": 0
+    },
+    {
+      "researcher": "R1",
+      "program": "D:median D:tree I:domain",
+      "fits": 3,
+      "retained": "tree/domain",
+      "retained_selection_mae": 5.226863,
+      "rejected_or_wasted": 0
+    },
+    {
+      "researcher": "R1x2 (illustration)",
+      "program": "D:median D:tree I:domain I:gbm I:forest D:gbm",
+      "fits": 6,
+      "retained": "gbm/domain",
+      "retained_selection_mae": 3.533775,
+      "rejected_or_wasted": 2
+    }
+  ],
+  "plan_hash": "ae2bdbf2d0b33f60"
+}

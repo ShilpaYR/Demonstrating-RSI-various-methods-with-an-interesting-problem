@@ -1,0 +1,4 @@
+step,operator,parent,candidate,status,selection_mae,duplicate,decision,best_so_far,fit_seconds,proposal_seconds
+1,D:median,root,median/raw,ok,14.816019,False,retain (new best),14.816019,0.003041,2e-06
+2,D:tree,root,tree/raw,ok,6.087008,False,retain (new best),6.087008,0.004666,2e-06
+3,I:domain,R1_s2,tree/domain,ok,5.226863,False,retain (new best),5.226863,0.00527,3e-06

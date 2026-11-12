@@ -1,0 +1,44 @@
+{
+  "trial_id": "n6",
+  "recipe": {
+    "model": "forest",
+    "features": "raw",
+    "seed": 17
+  },
+  "recipe_id": "forest/raw",
+  "recipe_hash": "92a082476168",
+  "task": "conventional",
+  "split_fingerprint": "0abbfd6e26ed625e",
+  "status": "ok",
+  "n_train": 276,
+  "n_selection": 92,
+  "selection_mae": 4.056404,
+  "fit_seconds": 0.256985,
+  "predictions": "trials/n6_predictions.csv",
+  "slices": {
+    "age<=7d": {
+      "n": 24,
+      "mae": 2.4452472222222337
+    },
+    "age_8-28d": {
+      "n": 38,
+      "mae": 5.74461666666667
+    },
+    "age>28d": {
+      "n": 30,
+      "mae": 3.2069277777777687
+    },
+    "contains_flyash": {
+      "n": 0,
+      "mae": null
+    },
+    "no_flyash": {
+      "n": 92,
+      "mae": 4.056404347826088
+    },
+    "high_strength>50MPa": {
+      "n": 30,
+      "mae": 5.69679333333335
+    }
+  }
+}

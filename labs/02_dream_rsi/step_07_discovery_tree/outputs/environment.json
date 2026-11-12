@@ -1,0 +1,12 @@
+{
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "scikit-learn": "1.9.1",
+  "task": "conventional",
+  "n_train": 276,
+  "n_selection": 92,
+  "n_final": 92,
+  "split_fingerprint": "0abbfd6e26ed625e"
+}

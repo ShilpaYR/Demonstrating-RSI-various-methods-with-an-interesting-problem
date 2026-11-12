@@ -1,0 +1,25 @@
+{
+  "criticism": "mix-design leakage in the row-level split",
+  "decision_rule": "comparative claim holds for unseen mixes if 1 - MAE(gbm)/MAE(linear) >= 10%",
+  "fits": [
+    {
+      "features": "domain",
+      "model": "gbm",
+      "seed": 17
+    },
+    {
+      "features": "domain",
+      "model": "linear",
+      "seed": 17
+    }
+  ],
+  "frozen_at": "2026-11-12T05:49:45Z",
+  "grouped_selection_rows_sharing_a_training_mix": 0.0,
+  "split": {
+    "n_final": 161,
+    "n_selection": 163,
+    "n_train": 500,
+    "split_fingerprint": "0d55c6bdd99228e8",
+    "task": "main_grouped"
+  }
+}

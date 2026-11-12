@@ -1,0 +1,44 @@
+{
+  "trial_id": "confirm_ablation",
+  "recipe": {
+    "model": "linear",
+    "features": "domain",
+    "seed": 17
+  },
+  "recipe_id": "linear/domain",
+  "recipe_hash": "9e1e0e0023ae",
+  "task": "main",
+  "split_fingerprint": "a3f37dcc85c9e57f",
+  "status": "ok",
+  "n_train": 618,
+  "n_selection": 206,
+  "selection_mae": 6.027343,
+  "fit_seconds": 0.004914,
+  "predictions": "trials/confirm_ablation_predictions.csv",
+  "slices": {
+    "age<=7d": {
+      "n": 58,
+      "mae": 4.6103754048064784
+    },
+    "age_8-28d": {
+      "n": 89,
+      "mae": 6.939698169331712
+    },
+    "age>28d": {
+      "n": 59,
+      "mae": 6.044029755511362
+    },
+    "contains_flyash": {
+      "n": 80,
+      "mae": 5.899471065666137
+    },
+    "no_flyash": {
+      "n": 126,
+      "mae": 6.108531594215695
+    },
+    "high_strength>50MPa": {
+      "n": 49,
+      "mae": 9.804987909816774
+    }
+  }
+}

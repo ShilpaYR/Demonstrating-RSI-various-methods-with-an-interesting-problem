@@ -1,0 +1,23 @@
+{
+  "child_R1": {
+    "hash": "0aa3724374d9",
+    "program": [
+      "D:median",
+      "D:tree",
+      "I:domain"
+    ]
+  },
+  "fits_each": 3,
+  "frozen_at": "2026-11-12T05:48:59Z",
+  "outer_reason": "D:linear (step 2, MAE 9.231) was superseded and never used as a parent, so it is removed; the IMPROVE operator now runs one fit earlier.",
+  "parent_R0": {
+    "hash": "22d2586a3002",
+    "program": [
+      "D:median",
+      "D:linear",
+      "D:tree"
+    ]
+  },
+  "same_start": "empty workspace, same split/evaluator/seed",
+  "task": "main"
+}

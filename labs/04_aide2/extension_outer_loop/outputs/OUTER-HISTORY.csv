@@ -1,0 +1,23 @@
+generation,candidate,dev_mean_mae,accepted,why
+0,D:median D:linear D:tree I:domain,5.091991666666666,True,start
+1,D:median D:linear D:tree D:poly_linear,5.972205,False,"replace low-gain I:domain (step 4, mean gain 0.88 MPa) with D:poly_linear"
+1,D:median D:linear D:forest I:domain,4.047805333333334,True,"replace low-gain D:tree (step 3, mean gain 2.30 MPa) with D:forest"
+1,D:median D:linear I:domain D:tree,5.454752,False,move high-gain I:domain one step earlier
+2,D:median D:linear D:forest D:gbm,3.8650446666666665,True,"replace low-gain I:domain (step 4, mean gain 0.17 MPa) with D:gbm"
+2,D:median D:linear I:abrams_only I:domain,5.631998666666667,False,"replace low-gain D:forest (step 3, mean gain 4.05 MPa) with I:abrams_only"
+2,D:median D:linear I:domain D:forest,4.21672,False,move high-gain I:domain one step earlier
+3,D:median D:linear D:forest I:gbm,3.8650446666666665,False,"replace low-gain D:gbm (step 4, mean gain 0.35 MPa) with I:gbm"
+3,D:median D:linear I:forest D:gbm,3.8650446666666665,False,"replace low-gain D:forest (step 3, mean gain 4.05 MPa) with I:forest"
+3,D:median D:linear D:forest I:tree,4.21672,False,explore I:tree at the last step
+4,D:median D:linear D:forest D:poly_linear,4.21672,False,"replace low-gain D:gbm (step 4, mean gain 0.35 MPa) with D:poly_linear"
+4,D:median D:linear D:tree D:gbm,3.9086769999999995,False,"replace low-gain D:forest (step 3, mean gain 4.05 MPa) with D:tree"
+4,D:median D:linear D:forest I:abrams_only,4.040376333333334,False,explore I:abrams_only at the last step
+5,D:median I:tree D:forest D:gbm,3.8650446666666665,False,"replace low-gain D:linear (step 2, mean gain 5.11 MPa) with I:tree"
+5,D:median D:linear D:forest D:tree,4.21672,False,explore D:tree at the last step
+5,D:median D:linear D:forest I:forest,4.21672,False,explore I:forest at the last step
+6,D:median D:linear D:poly_linear D:gbm,3.9086769999999995,False,"replace low-gain D:forest (step 3, mean gain 4.05 MPa) with D:poly_linear"
+6,D:median D:tree D:forest D:gbm,3.8650446666666665,False,"replace low-gain D:linear (step 2, mean gain 5.11 MPa) with D:tree"
+7,D:median D:linear I:tree D:gbm,3.9086769999999995,False,"replace low-gain D:forest (step 3, mean gain 4.05 MPa) with I:tree"
+7,D:median D:poly_linear D:forest D:gbm,3.8650446666666665,False,"replace low-gain D:linear (step 2, mean gain 5.11 MPa) with D:poly_linear"
+8,D:median D:linear I:abrams_only D:gbm,3.9086769999999995,False,"replace low-gain D:forest (step 3, mean gain 4.05 MPa) with I:abrams_only"
+8,D:median I:gbm D:forest D:gbm,3.8650446666666665,False,"replace low-gain D:linear (step 2, mean gain 5.11 MPa) with I:gbm"

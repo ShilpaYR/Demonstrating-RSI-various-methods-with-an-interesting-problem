@@ -1,0 +1,61 @@
+{
+  "baseline": "P0",
+  "choice_rule": "each arm retains its lower selection-MAE candidate; choices are frozen before the evaluation partition of the fresh task is read",
+  "fits_per_policy": 2,
+  "fresh_task": {
+    "n_final": 73,
+    "n_selection": 73,
+    "n_train": 218,
+    "split_fingerprint": "211aa71fb48cb6d3",
+    "task": "flyash"
+  },
+  "frozen_at": "2026-11-12T05:48:52Z",
+  "history_task": {
+    "n_final": 92,
+    "n_selection": 92,
+    "n_train": 276,
+    "split_fingerprint": "0abbfd6e26ed625e",
+    "task": "conventional"
+  },
+  "policies": {
+    "P0": {
+      "order": [
+        "A",
+        "B"
+      ],
+      "recipes": [
+        {
+          "features": "raw",
+          "model": "median",
+          "seed": 17
+        },
+        {
+          "features": "domain",
+          "model": "linear",
+          "seed": 17
+        }
+      ]
+    },
+    "P1": {
+      "order": [
+        "A",
+        "C"
+      ],
+      "recipes": [
+        {
+          "features": "raw",
+          "model": "median",
+          "seed": 17
+        },
+        {
+          "features": "raw",
+          "model": "tree",
+          "seed": 17
+        }
+      ]
+    }
+  },
+  "selected_from_replay": "P1",
+  "what_is_new": "Every fresh row contains fly ash (ash > 0). No fresh row appeared in the 10.07 history (row overlap = 0). Fly ash slows early strength gain, so the input-output relationship differs from conventional concrete.",
+  "what_the_author_knew": "The UCI concrete dataset is public and well known; the author has general knowledge that tree ensembles do well on it. No fly-ash outcome was inspected before this run."
+}

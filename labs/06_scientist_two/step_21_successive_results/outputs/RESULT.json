@@ -1,0 +1,35 @@
+{
+  "procedure_hash": "f97bddfc36e9",
+  "edges": [
+    {
+      "edge": "L0 -> L1",
+      "study": "10.18",
+      "hypothesis": "Abrams' w/b + log(age) features help a fixed linear recipe",
+      "retained": "linear/domain",
+      "selection_mae": 6.027343,
+      "split": "row",
+      "fits": 1,
+      "procedure_hash": "f97bddfc36e9"
+    },
+    {
+      "edge": "L1 -> L2",
+      "study": "10.19",
+      "hypothesis": "a boosted estimator beats the linear one on the same features (screen 2 ideas, ablate)",
+      "retained": "gbm/domain",
+      "selection_mae": 3.533775,
+      "split": "row",
+      "fits": 4,
+      "procedure_hash": "f97bddfc36e9"
+    },
+    {
+      "edge": "L2 -> L3",
+      "study": "10.20",
+      "hypothesis": "advantage survives a split by mix design (reviewer's leakage criticism)",
+      "retained": "gbm/domain, claim narrowed",
+      "selection_mae": 3.843896,
+      "split": "by mix design",
+      "fits": 2,
+      "procedure_hash": "f97bddfc36e9"
+    }
+  ]
+}

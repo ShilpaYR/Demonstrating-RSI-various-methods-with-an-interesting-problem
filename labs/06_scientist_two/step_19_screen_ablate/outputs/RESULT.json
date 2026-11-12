@@ -1,0 +1,15 @@
+{
+  "screen": {
+    "I1 boosted trees": 4.553944,
+    "I2 pairwise interactions": 5.645293
+  },
+  "selected": "I1 boosted trees",
+  "confirm": 3.533775,
+  "ablation": 6.027343,
+  "contribution": 0.4137093243241674,
+  "selected_recipe": {
+    "model": "gbm",
+    "features": "domain",
+    "seed": 17
+  }
+}

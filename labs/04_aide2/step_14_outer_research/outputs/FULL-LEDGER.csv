@@ -1,0 +1,18 @@
+timestamp,phase,kind,item,seconds,fits,note,lab
+2026-11-12T05:48:59Z,inner:R0,fit,R0_s1 D:median -> median/raw,0.014967,1,,10.13 (trace that motivated the edit)
+2026-11-12T05:48:59Z,inner:R0,fit,R0_s2 D:linear -> linear/raw,0.006699,1,,10.13 (trace that motivated the edit)
+2026-11-12T05:48:59Z,inner:R0,fit,R0_s3 D:tree -> tree/raw,0.006555,1,,10.13 (trace that motivated the edit)
+2026-11-12T05:48:59Z,inner:R0,fit,R0_s4 I:domain -> tree/domain,0.0074,1,,10.13 (trace that motivated the edit)
+2026-11-12T05:48:59Z,outer,outer_proposal,outer rule reads 10.13 trace,2.4e-05,0,rule-based outer researcher; LLM cost none,10.14
+2026-11-12T05:48:59Z,inner:R0,fit,R0_s1 D:median -> median/raw,0.003438,1,,10.14
+2026-11-12T05:48:59Z,inner:R0,fit,R0_s2 D:linear -> linear/raw,0.004826,1,,10.14
+2026-11-12T05:48:59Z,inner:R0,fit,R0_s3 D:tree -> tree/raw,0.004747,1,,10.14
+2026-11-12T05:48:59Z,inner:R1,fit,R1_s1 D:median -> median/raw,0.003041,1,,10.14
+2026-11-12T05:48:59Z,inner:R1,fit,R1_s2 D:tree -> tree/raw,0.004666,1,,10.14
+2026-11-12T05:48:59Z,inner:R1,fit,R1_s3 I:domain -> tree/domain,0.00527,1,,10.14
+2026-11-12T05:48:59Z,illustration:R1x2,fit,R1x2_s1 D:median -> median/raw,0.003114,1,,10.14
+2026-11-12T05:48:59Z,illustration:R1x2,fit,R1x2_s2 D:tree -> tree/raw,0.004596,1,,10.14
+2026-11-12T05:48:59Z,illustration:R1x2,fit,R1x2_s3 I:domain -> tree/domain,0.005215,1,,10.14
+2026-11-12T05:48:59Z,illustration:R1x2,fit,R1x2_s4 I:gbm -> gbm/domain,0.352613,1,,10.14
+2026-11-12T05:49:00Z,illustration:R1x2,fit,R1x2_s5 I:forest -> forest/domain,0.596497,1,,10.14
+2026-11-12T05:49:00Z,illustration:R1x2,fit,R1x2_s6 D:gbm -> gbm/raw,0.27633,1,,10.14

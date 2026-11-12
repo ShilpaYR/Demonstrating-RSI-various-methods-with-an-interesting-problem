@@ -1,0 +1,63 @@
+{
+  "lineage": [
+    {
+      "generation": 0,
+      "program": "D:median D:linear D:tree I:domain",
+      "hash": "62c26861f25b",
+      "dev_mean_mae": 5.091991666666666,
+      "change": "start (R0 from lab 10.13)"
+    },
+    {
+      "generation": 1,
+      "program": "D:median D:linear D:forest I:domain",
+      "hash": "76cc7c147d36",
+      "dev_mean_mae": 4.047805333333334,
+      "change": "replace low-gain D:tree (step 3, mean gain 2.30 MPa) with D:forest"
+    },
+    {
+      "generation": 2,
+      "program": "D:median D:linear D:forest D:gbm",
+      "hash": "512bb4dde684",
+      "dev_mean_mae": 3.8650446666666665,
+      "change": "replace low-gain I:domain (step 4, mean gain 0.17 MPa) with D:gbm"
+    }
+  ],
+  "heldout": [
+    {
+      "researcher": "R0",
+      "program": "D:median D:linear D:tree I:domain",
+      "heldout_mean_mae": 4.961853333333333,
+      "conventional:2026": 4.917774,
+      "flyash:2026": 4.530521,
+      "main_grouped:2026": 5.437265
+    },
+    {
+      "researcher": "R_human",
+      "program": "D:linear D:forest I:domain D:gbm",
+      "heldout_mean_mae": 3.6997319999999996,
+      "conventional:2026": 3.569007,
+      "flyash:2026": 3.379995,
+      "main_grouped:2026": 4.150194
+    },
+    {
+      "researcher": "gen1",
+      "program": "D:median D:linear D:forest I:domain",
+      "heldout_mean_mae": 3.7867710000000003,
+      "conventional:2026": 3.569007,
+      "flyash:2026": 3.641112,
+      "main_grouped:2026": 4.150194
+    },
+    {
+      "researcher": "gen2",
+      "program": "D:median D:linear D:forest D:gbm",
+      "heldout_mean_mae": 4.0048683333333335,
+      "conventional:2026": 4.056404,
+      "flyash:2026": 3.379995,
+      "main_grouped:2026": 4.578206
+    }
+  ],
+  "final_vs_R0_task_wins": 3,
+  "final_vs_human_task_wins": 0,
+  "n_heldout_tasks": 3,
+  "total_fits": 312
+}

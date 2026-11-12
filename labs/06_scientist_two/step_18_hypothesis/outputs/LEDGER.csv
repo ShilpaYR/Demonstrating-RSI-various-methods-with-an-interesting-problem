@@ -1,0 +1,3 @@
+timestamp,phase,kind,item,seconds,fits,note
+2026-11-12T05:49:44Z,experiment,fit,linear/raw,0.012303,1,
+2026-11-12T05:49:44Z,experiment,fit,linear/domain,0.004578,1,

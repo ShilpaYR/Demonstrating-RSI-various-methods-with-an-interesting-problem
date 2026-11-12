@@ -1,0 +1,5 @@
+timestamp,phase,kind,item,seconds,fits,note
+2026-11-12T05:49:44Z,screen,fit,gbm/domain@30%,0.230444,1,
+2026-11-12T05:49:44Z,screen,fit,poly_linear/domain@30%,0.007981,1,
+2026-11-12T05:49:44Z,confirm,fit,gbm/domain,0.402546,1,
+2026-11-12T05:49:44Z,confirm,fit,linear/domain,0.004914,1,

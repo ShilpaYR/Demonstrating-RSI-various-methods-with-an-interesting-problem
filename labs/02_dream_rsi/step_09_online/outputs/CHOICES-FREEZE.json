@@ -1,0 +1,19 @@
+{
+  "P0": {
+    "retained_recipe": {
+      "features": "domain",
+      "model": "linear",
+      "seed": 17
+    },
+    "selection_mae": 4.576621
+  },
+  "P1": {
+    "retained_recipe": {
+      "features": "raw",
+      "model": "tree",
+      "seed": 17
+    },
+    "selection_mae": 5.125708
+  },
+  "frozen_at": "2026-11-12T05:48:52Z"
+}

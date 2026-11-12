@@ -1,0 +1,44 @@
+{
+  "trial_id": "R0_s4",
+  "recipe": {
+    "model": "tree",
+    "features": "domain",
+    "seed": 17
+  },
+  "recipe_id": "tree/domain",
+  "recipe_hash": "05e2d358291b",
+  "task": "main",
+  "split_fingerprint": "a3f37dcc85c9e57f",
+  "status": "ok",
+  "n_train": 618,
+  "n_selection": 206,
+  "selection_mae": 5.226863,
+  "fit_seconds": 0.0074,
+  "predictions": "trials/R0_s4_predictions.csv",
+  "slices": {
+    "age<=7d": {
+      "n": 58,
+      "mae": 5.400465517241379
+    },
+    "age_8-28d": {
+      "n": 89,
+      "mae": 5.945735955056181
+    },
+    "age>28d": {
+      "n": 59,
+      "mae": 3.971802259887005
+    },
+    "contains_flyash": {
+      "n": 80,
+      "mae": 5.568949999999999
+    },
+    "no_flyash": {
+      "n": 126,
+      "mae": 5.009665343915344
+    },
+    "high_strength>50MPa": {
+      "n": 49,
+      "mae": 7.24792857142857
+    }
+  }
+}

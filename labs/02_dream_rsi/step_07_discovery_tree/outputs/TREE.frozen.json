@@ -1,0 +1,57 @@
+[
+  {
+    "fit_seconds": 0.0,
+    "node": "R",
+    "parent": "",
+    "proposal_seconds": 0.0,
+    "recipe": "workspace",
+    "recipe_json": "",
+    "selection_mae": "",
+    "status": "root",
+    "trial_record": ""
+  },
+  {
+    "fit_seconds": 0.011279,
+    "node": "A",
+    "parent": "R",
+    "proposal_seconds": 0.0,
+    "recipe": "median/raw",
+    "recipe_json": "{\"features\": \"raw\", \"model\": \"median\", \"seed\": 17}",
+    "selection_mae": 15.790652,
+    "status": "ok",
+    "trial_record": "trials/A.json"
+  },
+  {
+    "fit_seconds": 0.004899,
+    "node": "B",
+    "parent": "A",
+    "proposal_seconds": 1e-05,
+    "recipe": "linear/domain",
+    "recipe_json": "{\"features\": \"domain\", \"model\": \"linear\", \"seed\": 17}",
+    "selection_mae": 5.637845,
+    "status": "ok",
+    "trial_record": "trials/B.json"
+  },
+  {
+    "fit_seconds": 0.004165,
+    "node": "C",
+    "parent": "A",
+    "proposal_seconds": 1e-05,
+    "recipe": "tree/raw",
+    "recipe_json": "{\"features\": \"raw\", \"model\": \"tree\", \"seed\": 17}",
+    "selection_mae": 5.513138,
+    "status": "ok",
+    "trial_record": "trials/C.json"
+  },
+  {
+    "fit_seconds": 0.0,
+    "node": "D",
+    "parent": "C",
+    "proposal_seconds": 1e-06,
+    "recipe": "forest/domain (proposed)",
+    "recipe_json": "{\"features\": \"domain\", \"model\": \"forest\", \"seed\": 17}",
+    "selection_mae": "",
+    "status": "proposed",
+    "trial_record": ""
+  }
+]

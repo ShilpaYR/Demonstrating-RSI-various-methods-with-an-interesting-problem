@@ -1,0 +1,23 @@
+{
+  "contract_hash": "f5fb1c116a3af5ef",
+  "choices_hash": "f67e983dc787e75a",
+  "results": [
+    {
+      "policy": "P0",
+      "role": "baseline",
+      "retained": "linear/domain",
+      "selection_mae": 4.576621,
+      "evaluation_mae": 4.477067
+    },
+    {
+      "policy": "P1",
+      "role": "replay winner",
+      "retained": "tree/raw",
+      "selection_mae": 5.125708,
+      "evaluation_mae": 5.067968
+    }
+  ],
+  "online_winner": "P0",
+  "replay_winner": "P1",
+  "agree": false
+}

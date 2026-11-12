@@ -1,0 +1,26 @@
+{
+  "fixture_passes": {
+    "T0 edited by R0": 1,
+    "T0 edited by R1": 1
+  },
+  "heldout_mae": {
+    "T0 edited by R0": {
+      "conventional": 5.5131,
+      "flyash": 5.1257,
+      "main_grouped": 5.6792
+    },
+    "T0 edited by R1": {
+      "conventional": 4.9178,
+      "flyash": 4.5305,
+      "main_grouped": 5.4373
+    }
+  },
+  "heldout_diff_R0_minus_R1": {
+    "conventional": 0.5954,
+    "flyash": 0.5952,
+    "main_grouped": 0.242
+  },
+  "mean_diff": 0.477506,
+  "verdict": "INCONCLUSIVE: the two outcomes disagree or are mixed, so this exercise does not show that the better task researcher is the better improver.",
+  "fits": 24
+}

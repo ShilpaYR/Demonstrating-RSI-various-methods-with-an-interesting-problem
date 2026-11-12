@@ -1,0 +1,8 @@
+{
+  "retained_recipe": {
+    "features": "raw",
+    "model": "gbm",
+    "seed": 17
+  },
+  "selection_mae": 3.379995
+}

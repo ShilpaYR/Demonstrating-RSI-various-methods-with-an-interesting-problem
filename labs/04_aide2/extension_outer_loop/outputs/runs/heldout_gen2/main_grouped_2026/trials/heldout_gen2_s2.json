@@ -1,0 +1,44 @@
+{
+  "trial_id": "heldout_gen2_s2",
+  "recipe": {
+    "model": "linear",
+    "features": "raw",
+    "seed": 17
+  },
+  "recipe_id": "linear/raw",
+  "recipe_hash": "282b06fc756d",
+  "task": "main_grouped",
+  "split_fingerprint": "0d55c6bdd99228e8",
+  "status": "ok",
+  "n_train": 500,
+  "n_selection": 163,
+  "selection_mae": 8.09008,
+  "fit_seconds": 0.004289,
+  "predictions": "trials/heldout_gen2_s2_predictions.csv",
+  "slices": {
+    "age<=7d": {
+      "n": 38,
+      "mae": 8.055015058080286
+    },
+    "age_8-28d": {
+      "n": 79,
+      "mae": 6.508859667758571
+    },
+    "age>28d": {
+      "n": 46,
+      "mae": 10.834620346833546
+    },
+    "contains_flyash": {
+      "n": 60,
+      "mae": 8.141995256077347
+    },
+    "no_flyash": {
+      "n": 103,
+      "mae": 8.0598379276668
+    },
+    "high_strength>50MPa": {
+      "n": 34,
+      "mae": 10.162760263683532
+    }
+  }
+}

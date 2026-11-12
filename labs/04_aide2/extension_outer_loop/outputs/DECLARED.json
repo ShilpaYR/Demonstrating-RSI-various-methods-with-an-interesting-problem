@@ -1,0 +1,46 @@
+{
+  "R0": [
+    "D:median",
+    "D:linear",
+    "D:tree",
+    "I:domain"
+  ],
+  "R_human": [
+    "D:linear",
+    "D:forest",
+    "I:domain",
+    "D:gbm"
+  ],
+  "accept_margin": 0.005,
+  "candidates_per_generation": 3,
+  "dev_tasks": [
+    [
+      "pool",
+      101
+    ],
+    [
+      "pool",
+      102
+    ],
+    [
+      "pool",
+      103
+    ]
+  ],
+  "generations": 8,
+  "heldout_tasks": [
+    [
+      "conventional",
+      2026
+    ],
+    [
+      "flyash",
+      2026
+    ],
+    [
+      "main_grouped",
+      2026
+    ]
+  ],
+  "inner_budget_fits": 4
+}

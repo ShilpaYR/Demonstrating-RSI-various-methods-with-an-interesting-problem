@@ -1,0 +1,44 @@
+{
+  "trial_id": "n11",
+  "recipe": {
+    "model": "tree",
+    "features": "abrams_only",
+    "seed": 17
+  },
+  "recipe_id": "tree/abrams_only",
+  "recipe_hash": "f072a6be5a03",
+  "task": "flyash",
+  "split_fingerprint": "211aa71fb48cb6d3",
+  "status": "ok",
+  "n_train": 218,
+  "n_selection": 73,
+  "selection_mae": 4.540539,
+  "fit_seconds": 0.003491,
+  "predictions": "trials/n11_predictions.csv",
+  "slices": {
+    "age<=7d": {
+      "n": 10,
+      "mae": 3.8396833333333333
+    },
+    "age_8-28d": {
+      "n": 41,
+      "mae": 4.392967479674797
+    },
+    "age>28d": {
+      "n": 22,
+      "mae": 5.13412878787879
+    },
+    "contains_flyash": {
+      "n": 73,
+      "mae": 4.540538812785388
+    },
+    "no_flyash": {
+      "n": 0,
+      "mae": null
+    },
+    "high_strength>50MPa": {
+      "n": 15,
+      "mae": 7.251666666666667
+    }
+  }
+}

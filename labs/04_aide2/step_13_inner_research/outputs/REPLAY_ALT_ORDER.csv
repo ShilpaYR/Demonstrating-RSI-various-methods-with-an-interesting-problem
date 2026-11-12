@@ -1,0 +1,4 @@
+step,operator,candidate,result
+1,D:median,median/raw,recorded MAE 14.816
+2,D:linear,linear/raw,recorded MAE 9.231
+3,I:domain,linear/domain,UNKNOWN (never executed)

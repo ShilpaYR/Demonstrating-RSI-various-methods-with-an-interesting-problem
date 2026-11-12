@@ -1,0 +1,45 @@
+{
+  "trial_id": "screen_I2",
+  "recipe": {
+    "model": "poly_linear",
+    "features": "domain",
+    "seed": 17,
+    "train_fraction": 0.3
+  },
+  "recipe_id": "poly_linear/domain@30%",
+  "recipe_hash": "2eb01218912a",
+  "task": "main",
+  "split_fingerprint": "a3f37dcc85c9e57f",
+  "status": "ok",
+  "n_train": 185,
+  "n_selection": 206,
+  "selection_mae": 5.645293,
+  "fit_seconds": 0.007981,
+  "predictions": "trials/screen_I2_predictions.csv",
+  "slices": {
+    "age<=7d": {
+      "n": 58,
+      "mae": 4.121020573825783
+    },
+    "age_8-28d": {
+      "n": 89,
+      "mae": 6.963842663840398
+    },
+    "age>28d": {
+      "n": 59,
+      "mae": 5.15473057620981
+    },
+    "contains_flyash": {
+      "n": 80,
+      "mae": 5.351015249727503
+    },
+    "no_flyash": {
+      "n": 126,
+      "mae": 5.832135510967218
+    },
+    "high_strength>50MPa": {
+      "n": 49,
+      "mae": 8.839537004630486
+    }
+  }
+}

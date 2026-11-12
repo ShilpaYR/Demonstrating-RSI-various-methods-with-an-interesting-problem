@@ -1,0 +1,29 @@
+{
+  "choices_hash": "6a932c8f363b1c00",
+  "rows": [
+    {
+      "choice": "reference: ScientistTwo baseline (10.18)",
+      "recipe": "linear/raw",
+      "final_mae": 7.702387,
+      "n_final": 206
+    },
+    {
+      "choice": "AIDE\u00b2 R0 retained (10.13)",
+      "recipe": "tree/domain",
+      "final_mae": 4.515177,
+      "n_final": 206
+    },
+    {
+      "choice": "AIDE\u00b2 R1 retained (10.14)",
+      "recipe": "tree/domain",
+      "final_mae": 4.515177,
+      "n_final": 206
+    },
+    {
+      "choice": "ScientistTwo confirmed (10.19)",
+      "recipe": "gbm/domain",
+      "final_mae": 3.228019,
+      "n_final": 206
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "primary": {
+    "P0": {
+      "trace": [
+        {
+          "step": 1,
+          "node": "A",
+          "recipe": "median/raw",
+          "result": "recorded MAE 15.791",
+          "best_so_far": 15.790652
+        },
+        {
+          "step": 2,
+          "node": "B",
+          "recipe": "linear/domain",
+          "result": "recorded MAE 5.638",
+          "best_so_far": 5.637845
+        }
+      ],
+      "best_mae": 5.637845,
+      "units": 2,
+      "reused_fit_seconds": 0.016178,
+      "new_fits": 0,
+      "replay_seconds": 0.000315
+    },
+    "P1": {
+      "trace": [
+        {
+          "step": 1,
+          "node": "A",
+          "recipe": "median/raw",
+          "result": "recorded MAE 15.791",
+          "best_so_far": 15.790652
+        },
+        {
+          "step": 2,
+          "node": "C",
+          "recipe": "tree/raw",
+          "result": "recorded MAE 5.513",
+          "best_so_far": 5.513138
+        }
+      ],
+      "best_mae": 5.513138,
+      "units": 2,
+      "reused_fit_seconds": 0.015444,
+      "new_fits": 0,
+      "replay_seconds": 0.000175
+    }
+  },
+  "unsupported": {
+    "trace": [
+      {
+        "step": 1,
+        "node": "A",
+        "recipe": "median/raw",
+        "result": "recorded MAE 15.791",
+        "best_so_far": 15.790652
+      },
+      {
+        "step": 2,
+        "node": "C",
+        "recipe": "tree/raw",
+        "result": "recorded MAE 5.513",
+        "best_so_far": 5.513138
+      },
+      {
+        "step": 3,
+        "node": "D",
+        "result": "UNKNOWN: proposed, never executed"
+      }
+    ],
+    "best_mae": 5.513138,
+    "units": 2,
+    "reused_fit_seconds": 0.015444,
+    "new_fits": 0,
+    "replay_seconds": 0.000206
+  },
+  "reduced": {
+    "P0": {
+      "trace": [
+        {
+          "step": 1,
+          "node": "A",
+          "recipe": "median/raw",
+          "result": "recorded MAE 15.791",
+          "best_so_far": 15.790652
+        },
+        {
+          "step": 2,
+          "node": "B",
+          "recipe": "linear/domain",
+          "result": "recorded MAE 5.638",
+          "best_so_far": 5.637845
+        }
+      ],
+      "best_mae": 5.637845,
+      "units": 2,
+      "reused_fit_seconds": 0.016178,
+      "new_fits": 0,
+      "replay_seconds": 0.000247
+    },
+    "P1": {
+      "trace": [
+        {
+          "step": 1,
+          "node": "A",
+          "recipe": "median/raw",
+          "result": "recorded MAE 15.791",
+          "best_so_far": 15.790652
+        },
+        {
+          "step": 2,
+          "node": "C",
+          "result": "UNKNOWN: node absent from history"
+        }
+      ],
+      "best_mae": 15.790652,
+      "units": 1,
+      "reused_fit_seconds": 0.011279,
+      "new_fits": 0,
+      "replay_seconds": 0.000131
+    }
+  },
+  "selected": {
+    "selected_policy": "P1",
+    "selected_policy_hash": "ad643c15ece2dee8",
+    "baseline_policy": "P0",
+    "baseline_policy_hash": "efbeced782d84ed6",
+    "is_update": true,
+    "replay_scores": {
+      "P0": 5.637845,
+      "P1": 5.513138
+    },
+    "selection_rule": "lowest best recorded MAE; tie -> fewer units",
+    "tree_hash": "78d5c85754bf2804",
+    "frozen_at": "2026-11-12T05:48:52Z"
+  },
+  "selected_hash": "367914485d734769"
+}

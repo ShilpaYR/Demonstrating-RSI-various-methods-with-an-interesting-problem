@@ -1,0 +1,6 @@
+timestamp,phase,kind,item,seconds,fits,note
+2026-11-12T05:48:52Z,replay:primary,replay,P0,0.000315,0,reused 2 recorded outcomes
+2026-11-12T05:48:52Z,replay:primary,replay,P1,0.000175,0,reused 2 recorded outcomes
+2026-11-12T05:48:52Z,replay:unsupported,replay,UNSUPPORTED_A_C_D,0.000206,0,reused 2 recorded outcomes
+2026-11-12T05:48:52Z,replay:reduced-coverage,replay,P0_without_C,0.000247,0,reused 2 recorded outcomes
+2026-11-12T05:48:52Z,replay:reduced-coverage,replay,P1_without_C,0.000131,0,reused 1 recorded outcomes
