@@ -1,4 +1,9 @@
+[README.md](https://github.com/user-attachments/files/35448265/README.md)
 # Demonstrating RSI Methods on an Interesting Problem: Greener Concrete
+
+[![Watch the demo](https://img.youtube.com/vi/kdYig_Az7NE/maxresdefault.jpg)](https://youtu.be/kdYig_Az7NE)
+
+**▶ Video demo: [https://youtu.be/kdYig_Az7NE](https://youtu.be/kdYig_Az7NE)** · all three methods + final check, with every lab run live (≈10 min)
 
 **Assignment 5, RSI lecture.** This repo progressively implements the **Section 10 "Research Studio" codelabs** of the [RSI course map](https://github.com/dlmastery/simple-coding-harness/blob/backup-before-october-2026-revamp/rsi/COURSE-MAP.md#theme-10). It uses three state-of-the-art 2026 recursive-self-improvement methods on one problem of my own choosing:
 
@@ -32,15 +37,19 @@ The problem gives each RSI method something real to work with:
 | **Sealed final check** | Boosting + domain features: **3.23 MPa** MAE (linear baseline 7.70) | A row-level split ("new ages of known mixes") |
 | **Payoff** | Candidate 40 MPa mixes with about **195 kg/m³ of cement vs the 322 median** (≈100 kg CO₂/m³ less) | A screening aid only, not engineering advice |
 
-## Videos (one per part)
+## Video demo
 
-| Part | Topic | YouTube link |
+**[▶ Watch on YouTube](https://youtu.be/kdYig_Az7NE)**: one walkthrough covering every part, with each lab's `run.py` executed live.
+
+| Part | Topic | What is shown running |
 |---|---|---|
-| 1 | Problem + Dream-RSI (10.07–10.09 + loop) | *add link* |
-| 2 | AIDE² (10.13–10.15 + outer loop) | *add link* |
-| 3 | ScientistTwo (10.18–10.21) + final check + green-mix demo | *add link* |
+| Intro | Problem + contract | `data/DATA-CARD.md`, `rsi_concrete/contract.py` (sealed final partition) |
+| 1 | Dream-RSI (10.07–10.09 + dream loop) | `python run_all.py dream` |
+| 2 | AIDE² (10.13–10.15 + 8-generation outer loop) | `python run_all.py aide2` |
+| 3 | ScientistTwo (10.18–10.21) | `python run_all.py scientist2` |
+| Payoff | Sealed final check + green-mix designer | `python run_all.py final` |
 
-Scripts with timings, what to run and what to say are in [`video/VIDEO-SCRIPTS.md`](video/VIDEO-SCRIPTS.md).
+The recording script is in [`video/VIDEO-SCRIPTS.md`](video/VIDEO-SCRIPTS.md).
 
 ## Quick start
 
@@ -87,8 +96,8 @@ tests/                     pytest checks of the contract and the evidence bounda
 | "Demonstrate three state-of-the-art RSI methods, like dream-rsi, aide2, scientist2" | Exactly those three. Each also has an extension that closes its full loop (Dream-RSI, AIDE²). |
 | "Full code walkthrough of all the codelabs … showing execution of the code" | Each lab README has a step-by-step *Code walkthrough*. Executed notebooks are in `notebooks/`. The video scripts show each `run.py` executing live. |
 | "Explain the codelabs step by step" | Lab READMEs (walkthrough, measured results, acceptance checks, try-one-change, quiz answers) + `LAB-NOTE.md` (prediction → observation → explanation → limit) |
-| "All deliverables in github repo with a youtube video for each part" | This repo + 3 videos (links above, to be added after recording) |
-| "You can use AI coding … but explain step by step, recording video is a must" | See *AI assistance* below; the video scripts cover the explanation |
+| "All deliverables in github repo with a youtube video for each part" | This repo + [video walkthrough](https://youtu.be/kdYig_Az7NE) covering all three parts |
+| "You can use AI coding … but explain step by step, recording video is a must" | See *AI assistance* below; the [video](https://youtu.be/kdYig_Az7NE) covers the explanation |
 
 **Course rules followed in every lab:**
 - A prediction is written to a file before execution.
@@ -106,7 +115,7 @@ These are **laptop adaptations that preserve each method's mechanism, not its sc
 
 ## AI assistance
 
-The code and documents were produced with an AI coding assistant, as the assignment allows. The predictions in `outputs/PREDICTION.md` and `LAB-NOTE.md` were written by the assistant *before* each run; one of them (10.09) turned out wrong and is kept that way. The explanation by the author (@ShilpaYR) is in the recorded videos.
+The code and documents were produced with an AI coding assistant, as the assignment allows. The predictions in `outputs/PREDICTION.md` and `LAB-NOTE.md` were written by the assistant *before* each run; one of them (10.09) turned out wrong and is kept that way. The explanation by the author (@ShilpaYR) is in the [recorded video](https://youtu.be/kdYig_Az7NE).
 
 ## Sources
 
